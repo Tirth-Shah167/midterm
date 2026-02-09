@@ -9,5 +9,8 @@ package ca.sheridancollege.shtirthb.midterm_exam;
  * @author tirth
  */
 public class ProductManager {
-    
+    //prints the percentage of the discount
+    public void calculateDiscount(){
+        System.out.println("Discount is 10%");
+    }
 }
